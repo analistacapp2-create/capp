@@ -1,0 +1,93 @@
+{
+  "version": 2,
+  "skills": {
+    "data-manager-api-audience-ingestion": {
+      "source": "google/skills",
+      "commit": "91bc87d616a1c2b4a807f49a41ae0717c10f2fbe",
+      "sourceType": "github",
+      "skillPath": "skills/ads/data-manager-api-audience-ingestion/SKILL.md",
+      "computedHash": "bcf46d5eb55e0b0b8056a99e46f0209a97eae09fb684f681f3957d74050c25b4",
+      "installMode": "copy"
+    },
+    "data-manager-api-event-ingestion": {
+      "source": "google/skills",
+      "commit": "91bc87d616a1c2b4a807f49a41ae0717c10f2fbe",
+      "sourceType": "github",
+      "skillPath": "skills/ads/data-manager-api-event-ingestion/SKILL.md",
+      "computedHash": "eaaddcb95be4d0e0beb08c1bbc51c1230420b05bb98bec48aac2583a948372db",
+      "installMode": "copy"
+    },
+    "data-manager-api-setup": {
+      "source": "google/skills",
+      "commit": "91bc87d616a1c2b4a807f49a41ae0717c10f2fbe",
+      "sourceType": "github",
+      "skillPath": "skills/ads/data-manager-api-setup/SKILL.md",
+      "computedHash": "1234d4e5d59ca1ad954ea1c988eaa5a40eea50f1ef7faa4c699882a309d6221a",
+      "installMode": "copy"
+    },
+    "data-manager-api-troubleshooting": {
+      "source": "google/skills",
+      "commit": "91bc87d616a1c2b4a807f49a41ae0717c10f2fbe",
+      "sourceType": "github",
+      "skillPath": "skills/ads/data-manager-api-troubleshooting/SKILL.md",
+      "computedHash": "f3eb339fd2302b3a7d228b4e6c26d30de7b66dc0b4c8e8c6f819ff6b27060452",
+      "installMode": "copy"
+    },
+    "finding-google-skills": {
+      "source": "google/skills",
+      "commit": "91bc87d616a1c2b4a807f49a41ae0717c10f2fbe",
+      "sourceType": "github",
+      "skillPath": "skills/developers/finding-google-skills/SKILL.md",
+      "computedHash": "e0a5b85fcbe5626a71b07c853e215c109eab2fbe75e2edcefd6e921e62184752",
+      "installMode": "copy"
+    },
+    "gemini-api": {
+      "source": "google/skills",
+      "commit": "91bc87d616a1c2b4a807f49a41ae0717c10f2fbe",
+      "sourceType": "github",
+      "skillPath": "skills/cloud/gemini-api/SKILL.md",
+      "computedHash": "56789692d566b9fc75b6e8dd09ece8e53f03a74299cd25d6d264ecd5830b0ef3",
+      "installMode": "copy"
+    },
+    "google-ads-api-account-diagnostics": {
+      "source": "google/skills",
+      "commit": "91bc87d616a1c2b4a807f49a41ae0717c10f2fbe",
+      "sourceType": "github",
+      "skillPath": "skills/ads/google-ads-api-account-diagnostics/SKILL.md",
+      "computedHash": "9ff6faeeb1e19c675b83f83c1cb723ba3025c71f04215931c9e42753d8565c5c",
+      "installMode": "copy"
+    },
+    "google-ads-api-mcp-setup": {
+      "source": "google/skills",
+      "commit": "91bc87d616a1c2b4a807f49a41ae0717c10f2fbe",
+      "sourceType": "github",
+      "skillPath": "skills/ads/google-ads-api-mcp-setup/SKILL.md",
+      "computedHash": "83a8d438cc80f676bd8aefbc5d5c40881fdcfe8a64b62381f1861e9e55b64e8f",
+      "installMode": "copy"
+    },
+    "google-ads-api-quickstart": {
+      "source": "google/skills",
+      "commit": "91bc87d616a1c2b4a807f49a41ae0717c10f2fbe",
+      "sourceType": "github",
+      "skillPath": "skills/ads/google-ads-api-quickstart/SKILL.md",
+      "computedHash": "3eecb2a31397567464684439c7760dddc44b4886d214d8e8b65d19a36ac7f9a2",
+      "installMode": "copy"
+    },
+    "google-analytics-admin-api-basics": {
+      "source": "google/skills",
+      "commit": "91bc87d616a1c2b4a807f49a41ae0717c10f2fbe",
+      "sourceType": "github",
+      "skillPath": "skills/analytics/google-analytics-admin-api-basics/SKILL.md",
+      "computedHash": "e8c3e7c2edcdabbf20b2a7f522d7a59cb4cf7473cf418dc15eeb60be0395e7ca",
+      "installMode": "copy"
+    },
+    "google-analytics-data-api-basics": {
+      "source": "google/skills",
+      "commit": "91bc87d616a1c2b4a807f49a41ae0717c10f2fbe",
+      "sourceType": "github",
+      "skillPath": "skills/analytics/google-analytics-data-api-basics/SKILL.md",
+      "computedHash": "05d2f897b126b882bf42af1d9625a5fb2d011015dcb54516faf9c9d0cfaa18d2",
+      "installMode": "copy"
+    }
+  }
+}
