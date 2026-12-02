@@ -36,4 +36,7 @@
 
 ## Padrão para novas entregas
 
-O Claude Code segue a skill [`organizar-entregas-cliente`](.claude/skills/organizar-entregas-cliente/SKILL.md) sempre que cria algo para um cliente neste repositório.
+O Claude Code segue duas skills neste repositório:
+
+- [`organizar-entregas-cliente`](.claude/skills/organizar-entregas-cliente/SKILL.md): onde guardar cada entrega e como documentar.
+- [`capp-code`](.claude/skills/capp-code/SKILL.md): como escrever o código de site (blocos do Great Pages em HTML, CSS e JavaScript), com validador em `.claude/skills/capp-code/scripts/validar.js`.
