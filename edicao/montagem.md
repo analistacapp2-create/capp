@@ -13,7 +13,7 @@ Fase atual: 2 (entrevista) · Atualizado em 2026-12-08
 
 ## Decisões
 - Revisão: Premiere (entrega em arquivo de projeto)
-- Tipo e formato: —
+- Tipo e formato: reels vertical 9:16 (1080×1920), sempre na taxa de quadros real do material. Brutos chegam nos dois formatos (horizontal para recortar e vertical). Vídeo de teste: ~90 s, compilado de bastidores com algumas falas e músicas, retrospectiva 2026. Vídeos horizontais longos ficam para depois.
 - Pastas: projeto —; ferramentas `edicao/` (provisório)
 - Transcrição: —
 - Notas faladas: —
@@ -33,4 +33,4 @@ Fase atual: 2 (entrevista) · Atualizado em 2026-12-08
 - [ ] regras comuns
 
 ## Próximo passo
-Entrevista, decisão 2: tipo de vídeo e formato.
+Entrevista, decisão 3: pastas e organização (e onde o repositório fica no computador de quem edita no Premiere).
