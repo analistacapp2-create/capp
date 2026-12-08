@@ -14,7 +14,7 @@ Fase atual: 2 (entrevista) · Atualizado em 2026-12-08
 ## Decisões
 - Revisão: Premiere (entrega em arquivo de projeto)
 - Tipo e formato: reels vertical 9:16 (1080×1920), sempre na taxa de quadros real do material. Brutos chegam nos dois formatos (horizontal para recortar e vertical). Vídeo de teste: ~90 s, compilado de bastidores com algumas falas e músicas, retrospectiva 2026. Vídeos horizontais longos ficam para depois.
-- Pastas: projeto —; ferramentas `edicao/` (provisório)
+- Pastas: projeto `projetos/AAAA-MM-DD_Nome/` com `Brutos/`, `Musica/`, `Assets/`, `Docs/`, `Renders/`, `_CLAUDE/`; ferramentas `edicao/`. Regra: **copiar** para o projeto só o que for usado; nunca mover nem renomear os arquivos originais (os da raiz ou os que já estão numa pasta própria). XML do Premiere com caminhos relativos à pasta do projeto (validar com arquivo de teste).
 - Transcrição: —
 - Notas faladas: —
 - Animação: —
@@ -33,4 +33,4 @@ Fase atual: 2 (entrevista) · Atualizado em 2026-12-08
 - [ ] regras comuns
 
 ## Próximo passo
-Entrevista, decisão 3: pastas e organização (e onde o repositório fica no computador de quem edita no Premiere).
+Decisão 3, pendente: como o projeto chega ao computador do Premiere; quais brutos entram no compilado. Depois: decisão 4 (transcrição).
